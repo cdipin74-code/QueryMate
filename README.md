@@ -1,5 +1,7 @@
 # QueryMate
 
+**[Try the live demo](https://cdipin74-code-querymate-app-obutg2.streamlit.app/)** (it may take a moment to wake up)
+
 Ask a store database questions in plain English. QueryMate writes the SQL, runs it safely, and shows the answer as a number, table or chart.
 
 > "Which city has the highest revenue?" → SQL → answer, with the SQL shown
